@@ -114,4 +114,4 @@ Classes:
 
 BSc (Hons) Information Technology (Data Science)
 
-GitHub: https://github.com/IT24102404/Driver_Drowsiness_Detection_CNN
+GitHub: https://github.com/IT24102404
