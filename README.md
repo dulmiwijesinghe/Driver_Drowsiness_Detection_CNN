@@ -112,6 +112,6 @@ Classes:
 
 **Dulmi Wijesinghe**
 
-BSc (Hons) Information Technology (Data Science)
+BSc (Hons) Information Technology specialized in Data Science
 
 GitHub: https://github.com/IT24102404
