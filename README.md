@@ -14,7 +14,7 @@ An AI-powered Driver Drowsiness Detection System developed using Deep Learning, 
 ## Technologies Used
 
 - Python
-- TensorFlow / Keras
+- TensorFlow 
 - OpenCV
 - MediaPipe
 - NumPy
@@ -107,6 +107,11 @@ Input Size: 64 × 64
 Classes:
 - Open Eye
 - Closed Eye
+
+## Project Demo
+
+🎥 Demo Video:
+[Watch Demo]: https://drive.google.com/file/d/17JFLmO7qGH1owqrj9TnRQSR7Y61YN-Jg/view?usp=sharing
 
 ## Author
 
